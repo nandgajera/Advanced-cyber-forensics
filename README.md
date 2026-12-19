@@ -1,11 +1,3 @@
-# Advanced Cyber Forensics Practical
-
-**Submitted by:** Nand Gajera  
-**Enrollment number:** 25003111008081023  
-**Program:** Master of Technology in Cyber Security  
-**School:** School of Information Technology, Artificial Intelligence and Cyber Security (SITAICS)  
-**University:** Rashtriya Raksha University, Gandhinagar
-
 ## Contents
 
 - [Sample 1: Stuxnet (`stx.zip`)](#sample-1-stuxnet-stxzip)
